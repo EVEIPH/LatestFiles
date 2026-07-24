@@ -11,6 +11,9 @@ Donations accepted to Zifrian through paypal at ZifrianEVE@gmail.com
 Version 5.1
 
 ============================================
+Build 5.1.9701.28117
+* Updated database and images to July 23, 2026 versions.
+
 Build 5.1.9669.37703
 * Updated database and images to June 22, 2026 versions.
 * Added setting to application settings to ignore BPC prices in invention. The default is set to true.
