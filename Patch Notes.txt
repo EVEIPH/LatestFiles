@@ -11,6 +11,9 @@ Donations accepted to Zifrian through paypal at ZifrianEVE@gmail.com
 Version 5.1
 
 ============================================
+Build 5.1.9721.41630
+* Users should now be able to download prices from manually entered structures with markets.
+
 Build 5.1.9701.28117
 * Updated database and images to July 23, 2026 versions.
 
